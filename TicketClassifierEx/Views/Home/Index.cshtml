@@ -1,0 +1,29 @@
+﻿@model TicketClassifierEx.ViewModels.TicketViewModel
+
+<h2>Help Desk Ticket Classifier</h2>
+<form asp-action="Index"
+      method="post">
+    <div>
+        <label>Enter Ticket</label>
+        <br />
+        <textarea asp-for="Text" rows="5" cols="60">
+        </textarea>
+    </div>
+
+    <br />
+
+    <button type="submit">
+        Classify Ticket
+    </button>
+
+</form>
+
+@if (!string.IsNullOrWhiteSpace(Model?.Category))
+{
+    <hr />
+
+    <h3>
+        Predicted Category:
+        @Model.Category
+    </h3>
+}

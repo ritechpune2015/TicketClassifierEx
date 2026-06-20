@@ -1,0 +1,104 @@
+Text,Category
+Unable to login to application,Technical
+Password reset not working,Technical
+Application crashes on startup,Technical
+Cannot connect to database,Technical
+Server is down,Technical
+Getting error while saving data,Technical
+Unable to access dashboard,Technical
+Website is very slow,Technical
+Login page not loading,Technical
+User account locked,Technical
+Software installation failed,Technical
+Network connectivity issue,Technical
+Printer is not working,Technical
+Email service unavailable,Technical
+VPN connection failed,Technical
+System throwing exception,Technical
+Unable to upload files,Technical
+Report generation failed,Technical
+Data synchronization issue,Technical
+Application freezing frequently,Technical
+Need access to application,Technical
+Database timeout error,Technical
+Website showing 500 error,Technical
+Unable to export data,Technical
+Mobile app crashes on launch,Technical
+
+Need invoice copy,Billing
+Invoice amount incorrect,Billing
+Payment not reflected,Billing
+Refund not received,Billing
+Billing statement missing,Billing
+Wrong amount charged,Billing
+Need payment receipt,Billing
+Invoice generated twice,Billing
+Duplicate payment deducted,Billing
+Subscription renewal issue,Billing
+Need GST invoice,Billing
+Monthly bill not received,Billing
+Payment gateway failed but amount deducted,Billing
+Incorrect tax calculation,Billing
+Need refund status,Billing
+Invoice contains wrong details,Billing
+Outstanding balance clarification,Billing
+Need account statement,Billing
+Payment credited to wrong account,Billing
+Need copy of previous invoice,Billing
+Late fee charged incorrectly,Billing
+Auto debit failed,Billing
+Need payment confirmation,Billing
+Discount not applied in invoice,Billing
+Charge appears twice in statement,Billing
+
+Need details about training,Sales
+Want pricing information,Sales
+Interested in .NET course,Sales
+Need course syllabus,Sales
+When is next batch starting,Sales
+Need demo session,Sales
+Interested in Azure training,Sales
+Want information about internship,Sales
+Need details of React course,Sales
+Looking for corporate training,Sales
+Need fee structure for Python course,Sales
+Want to know placement support,Sales
+Need information about AI course,Sales
+Looking for weekend batches,Sales
+Interested in Full Stack course,Sales
+Can I attend a trial session,Sales
+Need details about online training,Sales
+Want to enroll for Azure DevOps course,Sales
+Need information about certification,Sales
+Interested in machine learning course,Sales
+Need training schedule,Sales
+Looking for customized training,Sales
+Need information about admission process,Sales
+Want to know available batches,Sales
+Can you share course brochure,Sales
+
+Need employment verification letter,HR
+Request for experience certificate,HR
+Need salary slip for last month,HR
+Leave balance inquiry,HR
+Need information about company holidays,HR
+Request for relieving letter,HR
+Unable to access employee portal,HR
+Need update on recruitment status,HR
+How to apply for leave,HR
+Need copy of appointment letter,HR
+Request for address change,HR
+Need PF account details,HR
+Want information about health insurance,HR
+Request for attendance correction,HR
+Need details about company policy,HR
+Unable to mark attendance,HR
+Need update on promotion process,HR
+Request for ID card replacement,HR
+Need information about payroll cycle,HR
+Request for salary revision discussion,HR
+Need update on interview result,HR
+How to download Form 16,HR
+Need details about maternity leave policy,HR
+Request for transfer to another location,HR
+Need information about employee benefits,HR
